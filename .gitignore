@@ -1,0 +1,16 @@
+# OS and editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local agent scratch space (shared instructions stay tracked)
+/.agents/local/
+
+# Add stack-specific generated paths here. Keep lockfiles tracked as appropriate.
